@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Aloknath Sah! 
 Full Stack Developer | React.js | JavaScript | Node.js | Web Performance | [Portfolio](https://aloknath-sah.github.io/my-portfolio)
 
-I am a passionate Full Stack Developer based in Bangalore, India, with 4 years of experience in building modern, scalable, and high-performance web applications. I specialize in React.js, JavaScript, Redux, Node.js, crafting intuitive and user-friendly UI experiences.
+I am a passionate Full Stack Developer based in Bangalore, India, with 5+ years of experience in building modern, scalable, and high-performance web applications. I specialize in React.js, JavaScript, Redux, Node.js, crafting intuitive and user-friendly UI experiences.
 <!--
 **Aloknath-sah/Aloknath-sah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
