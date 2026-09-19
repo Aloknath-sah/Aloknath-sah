@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Aloknath Sah! 
-Full Stack Developer | React.js | JavaScript | Node.js | Web Performance | [Portfolio](https://aloknath-sah.github.io/my-portfolio)
+Senior Software Developer | React.js | JavaScript | Node.js | Web Performance | [Portfolio](https://aloknath-sah.github.io/my-portfolio)
 
-I am a passionate Full Stack Developer based in Bangalore, India, with 5+ years of experience in building modern, scalable, and high-performance web applications. I specialize in React.js, JavaScript, Redux, Node.js, crafting intuitive and user-friendly UI experiences.
+I am a passionate Frontend Focused Full Stack Developer based in Bangalore, India, with 5+ years of experience in building modern, scalable, and high-performance web applications. I specialize in React.js, JavaScript, Redux, Node.js, crafting intuitive and user-friendly UI experiences.
 <!--
 **Aloknath-sah/Aloknath-sah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -19,21 +19,16 @@ Here are some ideas to get you started:
 
 ### About Me
 * 🎓 B.Tech Graduate with a strong foundation in web technologies.
-* 💻 Experienced in frontend performance optimization, state management, Java backened and UI/UX best practices.
+* 💻 Experienced in frontend performance optimization, state management, Python and node.js backend and UI/UX best practices.
 * 🌱 Constantly learning new frameworks, tools, and best practices to enhance development efficiency.
 * 🏋️‍♂️ Passionate about fitness, coding, and solving real-world problems with technology.
 * 🛠️ Love to collaborate with like-minded developers.
 
 ### Tech Stacks and Skills
 * Frontend: React.js, Redux, Tailwind CSS, HTML5, CSS3, JavaScript (ES6+).
-* Backend: Node.js, REST APIs.
+* Backend: Node.js, Python, REST APIs.
 * Tools & Platforms: Git, GitHub, Webpack, Postman, CI/CD Pipelines.
 * Testing: Jest, React Testing Library, Cypress.
-
-### 💡 What I'm Currently Working On
-* Exploring TypeScript & micro frontend architecture for modular development.
-* Enhancing React performance optimization techniques.
-* Learning High-Level Design (HLD) principles to design efficient, scalable, and maintainable systems.
 
 ### 📫How can you reach me
 connect with me on [linkedIn](https://www.linkedin.com/in/aloknath-sah-479509161).
