@@ -1,5 +1,5 @@
 # Hi there 👋 I'm Aloknath Sah! 
-Senior Software Developer | React.js | JavaScript | Node.js | Web Performance | [Portfolio](https://aloknath-sah.github.io/my-portfolio)
+Senior Software Developer | React.js | JavaScript | Node.js | Python | FastAPI | [Portfolio](https://aloknath-sah.github.io/my-portfolio)
 
 I am a passionate Frontend Focused Full Stack Developer based in Bangalore, India, with 5+ years of experience in building modern, scalable, and high-performance web applications. I specialize in React.js, JavaScript, Redux, Node.js, crafting intuitive and user-friendly UI experiences.
 <!--
